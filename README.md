@@ -32,6 +32,13 @@
   <img src="https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3" />
   <img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript" />
 </p>
+---
+
+## 📫 Connect with Me
+
+* GitHub: https://github.com/sravanimandarapu
+* LinkedIn: https://www.linkedin.com/in/sravanimand12/
+* Email: [sravanimandarapu01@gmail.com](mailto:sravanimandarapu01@gmail.com)
 
 ---
 
