@@ -17,6 +17,7 @@
 * **Frontend:** HTML, CSS, JavaScript
 * **Backend:** Basics of Node.js / Flask
 * **AI/ML:** Basic Machine Learning concepts
+* Cloud: Google Cloud, AWS
 * **Tools:** Git, GitHub, VS Code
 
 ---
